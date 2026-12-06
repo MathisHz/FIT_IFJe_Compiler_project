@@ -1,0 +1,6 @@
+/* Test with a comment
+   on multiple lines */
+add(
+    /* first number */ 42 ,
+    mul( 2 ,   3 ) /* end */
+)
