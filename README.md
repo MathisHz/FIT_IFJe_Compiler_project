@@ -1,5 +1,5 @@
 # Formal Languages and Compilers — Compiler Project
-**Author:** Mathis HERNANDEZ (295585)  
+**Author:** Mathis HERNANDEZ (xhernam00, 295585)  
 **Environment:** Python 3 (standard library `sys` only), tested on `merlin.fit.vutbr.cz`  
 **Github repository:** https://github.com/MathisHz/FIT_IFJe_Compiler_project
 
