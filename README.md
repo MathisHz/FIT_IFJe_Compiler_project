@@ -1,6 +1,7 @@
 # Formal Languages and Compilers — Compiler Project
-**Author:** Mathis HERNANDEZ (295585) 
-**Environment:** Python 3 (standard library `sys` only), tested on `merlin.fit.vutbr.cz`
+**Author:** Mathis HERNANDEZ (295585)  
+**Environment:** Python 3 (standard library `sys` only), tested on `merlin.fit.vutbr.cz`  
+**Github repository:** https://github.com/MathisHz/FIT_IFJe_Compiler_project
 
 ## 1. Running the Project
 No compilation or external libraries are required. From the project root on `merlin.fit.vutbr.cz`:
